@@ -1,0 +1,6 @@
+term,value,change_per_unit
+intercept,44.407860980572906,Baseline monthly_units = 44.4079
+flat_area_sqft,0.11191783555496151,+0.1119 monthly_units per +1 flat_area_sqft
+carpet_area_sqft,0.009905683737123028,+0.0099 monthly_units per +1 carpet_area_sqft
+occupants,13.41402524033427,+13.4140 monthly_units per +1 occupants
+ac_count,18.126123150781904,+18.1261 monthly_units per +1 ac_count

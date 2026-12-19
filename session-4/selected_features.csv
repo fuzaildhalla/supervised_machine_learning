@@ -1,0 +1,15 @@
+feature,abs_corr,corr_keep,rfe_keep,rf_importance,rf_keep
+km_driven__km_driven,0.2935883196630015,True,False,0.08981064709518903,True
+age_years__age_years,0.7136774675678844,True,True,0.5686716358542213,True
+condition_grade__condition_grade,0.47817123662089617,True,True,0.2970684306710617,True
+cat__brand_Bajaj,0.07580756573036156,False,True,0.006014238153549668,False
+cat__brand_Hero,0.03262297813621444,False,False,0.003114220304727017,False
+cat__brand_Honda,0.002696314368535663,False,False,0.003297807527761949,False
+cat__brand_TVS,0.02750660925679932,False,False,0.0046538431646561814,False
+cat__brand_Yamaha,0.1459067478067271,True,True,0.004128731187560472,False
+cat__fuel_Electric,0.11585827126407353,True,False,0.0038715848376076737,False
+cat__fuel_Petrol,0.11585827126407353,True,False,0.003738358917494428,False
+cat__city_Ahmedabad,0.02278360771674799,False,False,0.005000990503990662,False
+cat__city_Rajkot,0.0003455697436462157,False,False,0.0034193918650867877,False
+cat__city_Surat,0.045428427542516574,False,False,0.002640897384287072,False
+cat__city_Vadodara,0.02469838347435965,False,True,0.004569222532806071,False
